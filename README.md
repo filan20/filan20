@@ -9,8 +9,6 @@
 
 - 👯 I’m looking to collaborate on **Sustainability Software Engineering**
 
-- 👨‍💻 All of my projects are available at [http://filan20.github.io/portfolio/](http://filan20.github.io/portfolio/)
-
 - 💬 Ask me about **Security, Software Management, Sustainable Software**
 
 - 📫 How to reach me **filanfirmansyah20@gmail.com**
