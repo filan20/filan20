@@ -2,7 +2,7 @@
 
 # Filan Firmansyah
 
-### Network Engineering & IT Infrastructure Specialist | Cybersecurity & Enterprise Systems
+### Network Engineering & IT Infrastructure Specialist | Full-Stack Developer | Cybersecurity & Enterprise Systems
 
 Jakarta, Indonesia
 
@@ -17,18 +17,20 @@ Jakarta, Indonesia
 
 ## About Me
 
-Engineering practitioner with **6+ years of experience** designing, building, optimizing and securing mission-critical enterprise networks, data center infrastructure and information systems.
+**Full-Stack Developer, Network Engineer and IT Infrastructure Practitioner** with **6+ years of progressive experience** designing, building, optimizing and securing mission-critical enterprise networks, data center environments and production web applications.
 
-I work at the intersection of **network infrastructure, cybersecurity and backend systems engineering**. My focus combines hands-on troubleshooting with structured architecture, preventive maintenance and high-availability design to keep systems dependable and scalable.
+I work across the entire technology stack, from **enterprise networking and hardened Linux infrastructure** all the way up to **full-stack software engineering, RESTful APIs, relational databases and modern responsive interfaces**. My experience spans overseeing multi-floor connectivity and server operations for thousands of active users, delivering end-to-end institutional and commercial web platforms across the full SDLC and building lightweight security and operational tooling in Rust, Python, PHP and JavaScript.
+
+Across both infrastructure and software projects, I combine rapid root-cause troubleshooting with structured system architecture, preventive maintenance, automated testing and clear technical documentation so every system remains dependable, secure and maintainable as it scales.
 
 ---
 
 ## Core Focus Areas
 
-- **Network Engineering & Infrastructure:** Enterprise network design & schematics, capacity planning, routing & switching (Cisco, MikroTik), multi-floor wireless infrastructure, fiber optic & structured cabling, data center operations, high availability and network diagnostics.
-- **Cybersecurity & Resilience:** Firewall & cyber defense, VPN & encryption protocols, Linux server administration & hardening, rapid root-cause troubleshooting, incident response and Disaster Recovery Planning (DRP).
-- **Systems & Application Engineering:** Full-cycle backend & web development, RESTful API architecture, relational database engineering, containerization and secure system integrations.
-- **Documentation & Sustainable Engineering:** Network blueprints, SOPs, preventive maintenance workflows and sustainable software engineering practices.
+- **Full-Stack Web & Systems Engineering:** End-to-end application development across the full SDLC using Python (Django), PHP (Laravel, CodeIgniter), Rust, Golang and modern JavaScript/TypeScript frontends (Vue.js, React, Tailwind CSS). Experienced in designing clean RESTful APIs, atomic relational database workflows (PostgreSQL, MySQL, MariaDB), containerization (Docker), automated/manual QA testing and secure third-party integrations.
+- **Network Engineering & Infrastructure:** Enterprise network architecture & schematics, capacity planning, routing & switching (Cisco, MikroTik), multi-floor wireless access point deployments, fiber optic & structured cabling coordination, data center operations, high availability optimization and network performance diagnostics.
+- **Cybersecurity & System Resilience:** Firewall & cyber defense, SIEM and log correlation, VPN & encryption protocols, Linux server administration & hardening, application security (AppSec), incident response, preventive maintenance schedules and Disaster Recovery Planning (DRP).
+- **Engineering Operations & Sustainable Software:** System blueprints, topology records, SOP documentation, tier-2/tier-3 issue resolution, stakeholder alignment, technical mentoring and sustainable software engineering practices.
 
 ---
 
@@ -102,7 +104,7 @@ I work at the intersection of **network infrastructure, cybersecurity and backen
 
 ## Collaboration & Contact
 
-Open to discussions and collaboration on **Enterprise Network Architecture**, **Cybersecurity & Infrastructure Resilience**, **Backend/Systems Engineering** and **Sustainable Software Engineering**.
+Open to discussions and collaboration on **Full-Stack Web & Systems Engineering**, **Enterprise Network Architecture**, **Cybersecurity & Infrastructure Resilience** and **Sustainable Software Engineering**.
 
 - **LinkedIn:** [linkedin.com/in/filan-firmansyah](https://linkedin.com/in/filan-firmansyah)
 - **Email:** [filanfirmansyah20@gmail.com](mailto:filanfirmansyah20@gmail.com)
