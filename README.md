@@ -102,6 +102,20 @@ Across both infrastructure and software projects, I combine rapid root-cause tro
 
 ---
 
+## Featured Open-Source Project
+
+### [Guard the Vibe](https://github.com/filan20/Guard-The-Vibe)
+
+**Stack-Aware Modular `SKILL.md` Security Suite (30 Skills) & Zero-Dependency Static Pre-Scanner (43 Rules)**
+
+Designed to bring senior-level pre-deploy security reviews to rapidly built and AI-assisted applications across **Claude Code**, **Cursor**, **Antigravity**, **Codex**, **Gemini CLI** and **GitHub Copilot**.
+
+- **30 Modular Security Skills:** Smart stack-routed pre-deploy orchestrator (`vibe-security-audit`) plus 29 domain skills covering secrets, Auth/IDOR, OAuth/OTP, injections/XSS, RSC/frontend boundaries, PII/UU PDP hygiene, API abuse, GraphQL/tRPC, realtime/cron, payments (Stripe, Midtrans, Xendit), outbound webhooks, MCP/AI agents, deserialization/XXE, ReDoS, cache/CDN isolation, CI/CD, serverless/edge, desktop/extensions and mobile hardening.
+- **Zero-Dependency Static Pre-Scanner (`gtv-scan`):** Python 3 stdlib scanner with 43 rules (`GTV-001`–`GTV-043`), automatic `[REDACTED]` secret masking, inline `gtv-ignore` / `.gtvignore` controls, and `text`, `json` and **SARIF 2.1.0** output for CI/CD integration.
+- **Cross-Agent Distribution:** Pack-based installers (`all`, `core`, `web`, `ai`, `mobile`, `desktop`) for Linux, macOS and Windows PowerShell backed by automated contract and regression tests.
+
+---
+
 ## Collaboration & Contact
 
 Open to discussions and collaboration on **Full-Stack Web & Systems Engineering**, **Enterprise Network Architecture**, **Cybersecurity & Infrastructure Resilience** and **Sustainable Software Engineering**.
