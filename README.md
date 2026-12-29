@@ -102,7 +102,17 @@ Across both infrastructure and software projects, I combine rapid root-cause tro
 
 ---
 
-## Featured Open-Source Project
+## Featured Open-Source Projects
+
+### [Pantau](https://github.com/filan20/Pantau)
+
+**Lightweight Single-Binary Mini SIEM in Rust with YAML Correlation, Guardrailed MikroTik Active Response & Offline SOC Console**
+
+Built for mid-sized network and security operations teams (campuses, hospitals, regional offices and growing enterprises) that need practical visibility and rapid response without heavy SIEM clusters.
+
+- **Multi-Protocol Ingestion & Parsers:** Async UDP/TCP syslog collectors (with bounded line/connection limits, RFC 3164 timezone offset & New Year rollover handling) and HTTP JSON ingestion for **MikroTik RouterOS**, **Cisco IOS**, **Linux (`sshd`/`sudo`)** and **Nginx/Apache** logs.
+- **YAML Correlation & Threat Enrichment:** 12 built-in MITRE ATT&CK rules across 5 strategies (`match`, `threshold`, `distinct`, `sequence`, `heartbeat`), weighted 1–100 risk scoring, O(1)/prefix-indexed IP/CIDR threat intelligence and asset criticality enrichment persisted to SQLite (`~13,800 events/sec` single-threaded end-to-end with batched SQLite WAL + SHA-256 archive).
+- **Guardrailed Active Response & Governance:** MikroTik RouterOS v7 REST API IP blocking and rollback (`unblock`) protected by a permanent private/management whitelist, mandatory TTL, SQLite-persisted hourly circuit breaker, strict TLS, L1/L2 RBAC approval workflow, NIST SP 800-61 case management with acknowledge/containment SLA tracking (UU PDP 3x24h ready), tamper-evident rotating SHA-256 hash-chain archive, Prometheus `/metrics` and a 100% offline SOC web console.
 
 ### [Guard the Vibe](https://github.com/filan20/Guard-The-Vibe)
 
